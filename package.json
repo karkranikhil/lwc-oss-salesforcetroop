@@ -6,7 +6,7 @@
     "bugs": "https://github.com/karkranikhil/lwc-oss-salesforcetroop/issues",
     "dependencies": {
         "compression": "^1.7.4",
-        "express": "^4.17.1",
+        "express": "^4.22.1",
         "helmet": "^3.21.3"
     },
     "devDependencies": {
